@@ -116,7 +116,7 @@ jobs:
       # performance takes the best of five, which a real regression depresses in
       # every run and runner contention depresses in only some.
       - name: Audit
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           configPath: ./site/lighthouse/lighthouserc.json
           uploadArtifacts: true
@@ -149,7 +149,7 @@ jobs:
         working-directory: blog
         run: bun e2e/check-bundle.mjs
       - name: Audit
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # v12
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           configPath: ./blog/lighthouse/lighthouserc.cjs
           uploadArtifacts: true
